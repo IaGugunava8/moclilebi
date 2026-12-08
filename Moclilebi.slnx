@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Moclilebi.Api/Moclilebi.Api.csproj" />
+    <Project Path="src/Moclilebi.Application/Moclilebi.Application.csproj" />
+    <Project Path="src/Moclilebi.Domain/Moclilebi.Domain.csproj" />
+    <Project Path="src/Moclilebi.Infrastructure/Moclilebi.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Moclilebi.Api.IntegrationTests/Moclilebi.Api.IntegrationTests.csproj" />
+    <Project Path="tests/Moclilebi.Application.Tests/Moclilebi.Application.Tests.csproj" />
+    <Project Path="tests/Moclilebi.ArchitectureTests/Moclilebi.ArchitectureTests.csproj" />
+    <Project Path="tests/Moclilebi.Domain.Tests/Moclilebi.Domain.Tests.csproj" />
+  </Folder>
+</Solution>
